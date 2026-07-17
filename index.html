@@ -496,7 +496,24 @@
   .tool-pill .dot2{background:var(--green);}
 
   /* section fade backdrop texture */
-  section{position:relative;}
+  section{position:relative;}  /* ---------- lightbox ---------- */
+  .case-gallery .real-shot img, .canva-item img{cursor:zoom-in;}
+  #lightbox{
+    position:fixed;inset:0;background:rgba(20,15,18,.92);z-index:500;
+    display:flex;align-items:center;justify-content:center;padding:40px;
+    opacity:0;pointer-events:none;transition:opacity .3s ease;
+  }
+  #lightbox.open{opacity:1;pointer-events:auto;}
+  #lightbox img{max-width:90vw;max-height:88vh;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.5);
+    transform:scale(.96);transition:transform .3s ease;}
+  #lightbox.open img{transform:scale(1);}
+  #lightboxClose{
+    position:absolute;top:24px;right:28px;width:44px;height:44px;border-radius:50%;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);color:#fff;
+    font-size:20px;display:flex;align-items:center;justify-content:center;cursor:pointer;
+    transition:background .25s ease;
+  }
+  #lightboxClose:hover{background:rgba(255,255,255,.2);}
 </style>
 </head>
 <body>
@@ -967,6 +984,11 @@
   </div>
 </footer>
 
+<div id="lightbox">
+  <div id="lightboxClose">✕</div>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
 <script>
 // ---- header scroll state ----
 const header = document.getElementById('topHeader');
@@ -1109,6 +1131,31 @@ function handleContactSubmit(event) {
     });
   return false;
 }
+
+// ---- lightbox: click to enlarge case study & canva graphic images ----
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+function openLightbox(src, alt) {
+  lightboxImg.src = src;
+  lightboxImg.alt = alt || '';
+  lightbox.classList.add('open');
+}
+function closeLightbox() {
+  lightbox.classList.remove('open');
+}
+document.addEventListener('click', (e) => {
+  const img = e.target.closest('.case-gallery .real-shot img, .canva-item img');
+  if (img) {
+    openLightbox(img.src, img.alt);
+    return;
+  }
+  if (e.target === lightbox || e.target.id === 'lightboxClose') {
+    closeLightbox();
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeLightbox();
+});
 </script>
 </body>
 </html>
