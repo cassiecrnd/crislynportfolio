@@ -9,17 +9,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#FAF6EE;
-    --paper-dim:#F1E9D8;
-    --ink:#1C1613;
-    --ink-soft:#4A3F3A;
-    --slate:#8C7F72;
-    --line:#E3D6BC;
-    --green:#B8923F;
-    --green-deep:#8F6E2C;
-    --green-soft:rgba(184,146,63,0.14);
-    --violet:#6B2737;
-    --violet-soft:rgba(107,39,55,0.10);
+    --paper:#FDF4F7;
+    --paper-dim:#FBE6EE;
+    --ink:#2B2027;
+    --ink-soft:#5E4A54;
+    --slate:#9C8790;
+    --line:#F3D9E3;
+    --green:#C9A24B;
+    --green-deep:#A67F35;
+    --green-soft:rgba(201,162,75,0.14);
+    --violet:#D6789D;
+    --violet-soft:rgba(214,120,157,0.12);
     --radius:20px;
     --radius-sm:12px;
     --maxw:1180px;
@@ -510,7 +510,6 @@
     <a href="#work">Work</a>
     <a href="#services">Services</a>
     <a href="#process">Process</a>
-    <a href="#testimonials">Reviews</a>
   </nav>
   <a href="#contact" class="btn btn-primary btn-sm">Start a project</a>
 </header>
@@ -524,7 +523,6 @@
   <a href="#results" data-label="Results"><span>Results</span></a>
   <a href="#gallery" data-label="Gallery"><span>Gallery</span></a>
   <a href="#process" data-label="Process"><span>Process</span></a>
-  <a href="#testimonials" data-label="Reviews"><span>Reviews</span></a>
   <a href="#contact" data-label="Contact"><span>Contact</span></a>
 </nav>
 
@@ -553,7 +551,7 @@
       <div class="growth-card">
         <div class="gc-top"><span>ACCOUNT GROWTH — LAST 6 MONTHS</span><span>● LIVE</span></div>
         <svg viewBox="0 0 320 120" width="100%">
-          <polyline id="growthPath" points="0,100 40,88 80,92 120,64 160,70 200,40 240,44 280,14 320,10" fill="none" stroke="#B8923F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline id="growthPath" points="0,100 40,88 80,92 120,64 160,70 200,40 240,44 280,14 320,10" fill="none" stroke="#C9A24B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <div class="gc-stats">
           <div><div class="n">+212%</div><div class="l">Reach</div></div>
@@ -662,13 +660,6 @@
         <a href="#contact" class="btn btn-ghost btn-sm">Want this on your page? →</a>
       </div>
     </article>
-
-    <!-- Reusable template placeholder -->
-    <div class="case-template reveal">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
-      <h4 style="color:var(--ink);">Next case study slot</h4>
-      <p style="font-size:14px;max-width:420px;margin:8px auto 0;">This template is reusable — drop in a new client industry, challenge, strategy, gallery, and metrics without touching the layout.</p>
-    </div>
   </div>
 </section>
 
@@ -824,38 +815,6 @@
   </div>
 </section>
 
-<!-- ============ TESTIMONIALS ============ -->
-<section id="testimonials" style="background:var(--paper-dim);">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Testimonials</div>
-      <h2>What clients say after the first month.</h2>
-    </div>
-    <div class="t-carousel reveal">
-      <div class="t-card">
-        <div class="t-head"><div class="t-avatar">MK</div><div><div class="t-name">M. Kepner</div><div class="t-role">Founder, Design Studio</div></div></div>
-        <p class="t-quote">Crislyn took over our social presence and it finally feels intentional — every post ties back to a plan instead of guessing.</p>
-        <div class="stars">★★★★★</div>
-      </div>
-      <div class="t-card">
-        <div class="t-head"><div class="t-avatar">JR</div><div><div class="t-name">J. Reyes</div><div class="t-role">Operations Lead, PharmaShield</div></div></div>
-        <p class="t-quote">The GoHighLevel automations she set up saved our team hours every week and made our lead follow-up feel effortless.</p>
-        <div class="stars">★★★★★</div>
-      </div>
-      <div class="t-card">
-        <div class="t-head"><div class="t-avatar">AT</div><div><div class="t-name">A. Torres</div><div class="t-role">Events Director</div></div></div>
-        <p class="t-quote">Reliable, organized, and communicates clearly — exactly what you want from someone managing your brand online.</p>
-        <div class="stars">★★★★★</div>
-      </div>
-      <div class="t-card">
-        <div class="t-head"><div class="t-avatar">+</div><div><div class="t-name">Your name here</div><div class="t-role">Add a testimonial</div></div></div>
-        <p class="t-quote">Testimonial placeholder — swap in a client quote and photo.</p>
-        <div class="stars">★★★★★</div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <div class="lux-divider reveal" style="padding:36px 32px;"><span class="lux-diamond"></span></div>
 
 <!-- ============ EXPERIENCE ============ -->
@@ -939,13 +898,15 @@
       <div class="eyebrow">Contact</div>
       <h2 style="font-size:clamp(26px,3.4vw,38px);">Let's build a system your content can actually run on.</h2>
       <p style="margin-top:16px;font-size:16px;max-width:480px;">Tell me a bit about your business and where content currently stands — I'll follow up with next steps.</p>
-      <form style="margin-top:32px;" onsubmit="event.preventDefault(); this.querySelector('.btn').textContent='Sent ✓';">
-        <div class="field"><label>Name</label><input type="text" placeholder="Your full name" required></div>
-        <div class="field"><label>Email</label><input type="email" placeholder="you@business.com" required></div>
+      <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="margin-top:32px;" onsubmit="return handleContactSubmit(event)">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="display:none;"><label>Leave this field empty: <input name="bot-field"></label></p>
+        <div class="field"><label>Name</label><input type="text" name="name" placeholder="Your full name" required></div>
+        <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@business.com" required></div>
         <div class="field"><label>What do you need help with?</label>
-          <select><option>Social Media Management</option><option>GoHighLevel Automation</option><option>Virtual Assistance</option><option>Shopify / E-commerce</option></select>
+          <select name="service"><option>Social Media Management</option><option>GoHighLevel Automation</option><option>Virtual Assistance</option><option>Shopify / E-commerce</option></select>
         </div>
-        <div class="field"><label>Message</label><textarea rows="4" placeholder="Tell me about your business..."></textarea></div>
+        <div class="field"><label>Message</label><textarea name="message" rows="4" placeholder="Tell me about your business..."></textarea></div>
         <button type="submit" class="btn btn-primary">Send message</button>
       </form>
     </div>
@@ -954,8 +915,7 @@
       <a href="mailto:coronadocassie17@gmail.com">✉️ coronadocassie17@gmail.com</a>
       <a href="https://linkedin.com/in/crislyncoronado" target="_blank">💼 linkedin.com/in/crislyncoronado</a>
       <a href="#hero">🌐 Full portfolio — scroll to top</a>
-      <a href="#" onclick="return false;">📘 Facebook — add link</a>
-      <a href="#" onclick="return false;">📸 Instagram — add link</a>
+      <a href="https://wa.me/639274660156" target="_blank">💬 WhatsApp +63 927 466 0156</a>
     </div>
   </div>
 </section>
@@ -969,8 +929,7 @@
       <div class="footer-social">
         <a href="mailto:coronadocassie17@gmail.com" title="Email">✉</a>
         <a href="https://linkedin.com/in/crislyncoronado" target="_blank" title="LinkedIn">in</a>
-        <a href="#" onclick="return false;" title="Facebook">f</a>
-        <a href="#" onclick="return false;" title="Instagram">ig</a>
+        <a href="https://wa.me/639274660156" target="_blank" title="WhatsApp">💬</a>
       </div>
     </div>
     <div class="footer-col">
@@ -1119,6 +1078,37 @@ const luxWords = document.querySelectorAll('.lux-word');
 luxWords.forEach((w, i) => {
   setTimeout(() => w.classList.add('in'), 120 + i * 90);
 });
+
+// ---- contact form: real Netlify AJAX submission ----
+function encodeFormData(form) {
+  const data = new FormData(form);
+  return new URLSearchParams(data).toString();
+}
+function handleContactSubmit(event) {
+  event.preventDefault();
+  const form = event.target;
+  const btn = form.querySelector('button[type="submit"]');
+  const originalText = btn.textContent;
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: encodeFormData(form)
+  })
+    .then(() => {
+      btn.textContent = 'Sent ✓';
+      form.reset();
+      setTimeout(() => { btn.textContent = originalText; btn.disabled = false; }, 4000);
+    })
+    .catch((error) => {
+      console.error('Form submission error:', error);
+      btn.textContent = 'Error — try again';
+      btn.disabled = false;
+      setTimeout(() => { btn.textContent = originalText; }, 4000);
+    });
+  return false;
+}
 </script>
 </body>
 </html>
